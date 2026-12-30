@@ -1,0 +1,15 @@
+ROULETTE ANALYZER — Android install notes
+
+This folder contains a Progressive Web App (PWA), not a signed APK.
+
+To install it as an app:
+1. Upload the contents of this folder to a website that supports HTTPS.
+2. Open that HTTPS website in Chrome on your Android phone.
+3. Open Chrome menu (⋮) and choose "Install app" or "Add to Home screen".
+4. Confirm. The app icon will appear on your home screen.
+
+Important:
+- A PWA must be served from HTTPS (or localhost) for installation and offline caching.
+- Opening index.html directly from the Downloads folder will let you use it, but will not install it as a proper PWA.
+- Spin history is stored in the browser on that device.
+- The app only analyzes recorded history; roulette outcomes remain random and it cannot predict the next result reliably.
